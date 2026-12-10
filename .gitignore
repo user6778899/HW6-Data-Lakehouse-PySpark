@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+catalog/
+input/*.csv
+results/*
+screenshots/*
+logs/*
+models/*
+results/hw6_iceberg_catalog_and_tables.zip

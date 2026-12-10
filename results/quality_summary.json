@@ -1,0 +1,57 @@
+{
+  "variant": 2,
+  "segment_filter": "lower(name) contains 'python'",
+  "source_python_vacancies": 4894,
+  "silver_vacancies": 3731,
+  "vacancies_with_valid_salary": 625,
+  "removed_rows": 1163,
+  "checks": [
+    {
+      "check": "required_fields",
+      "explanation": "Обязательные поля: название и дата публикации не пустые.",
+      "checked_rows": 4894,
+      "passed_rows": 4894,
+      "failed_rows": 0
+    },
+    {
+      "check": "date_not_future",
+      "explanation": "Дата публикации не позже текущего момента; ловит ошибочные даты из будущего.",
+      "checked_rows": 4894,
+      "passed_rows": 4894,
+      "failed_rows": 0
+    },
+    {
+      "check": "salary_range",
+      "explanation": "Зарплата на руки в диапазоне 10 000–2 000 000 руб.; ловит выбросы и ошибки единиц измерения.",
+      "checked_rows": 812,
+      "passed_rows": 731,
+      "failed_rows": 81
+    },
+    {
+      "check": "salary_bounds_order",
+      "explanation": "Нижняя граница не превышает верхнюю; ловит перепутанные salary_from и salary_to.",
+      "checked_rows": 812,
+      "passed_rows": 812,
+      "failed_rows": 0
+    },
+    {
+      "check": "skills_parsed",
+      "explanation": "После разбора массива есть хотя бы один непустой навык; ловит пустые и повреждённые строки.",
+      "checked_rows": 4894,
+      "passed_rows": 3731,
+      "failed_rows": 1163
+    },
+    {
+      "check": "currency_rub",
+      "explanation": "Для расчёта в рублях принимаются только RUR/RUB; ловит смешение валют.",
+      "checked_rows": 812,
+      "passed_rows": 730,
+      "failed_rows": 82
+    }
+  ],
+  "gross_to_net_rule": "gross salary × 0.87; net salary left unchanged",
+  "salary_range_rub": [
+    10000.0,
+    2000000.0
+  ]
+}

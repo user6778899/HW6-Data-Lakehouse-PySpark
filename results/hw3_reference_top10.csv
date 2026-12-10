@@ -1,0 +1,31 @@
+﻿stack_size,hw3_rank,stack,hw3_count
+1,1,Python,123
+1,2,Python; SQL,30
+1,3,Python; Git; REST; Redis,29
+1,4,Python; Django Framework,25
+1,5,Python; SQL; PostgreSQL,24
+1,6,Python; Linux,23
+1,7,Python; PostgreSQL; Django Framework,23
+1,8,Python; Redis; Git; REST,23
+1,9,Python; PostgreSQL,22
+1,10,Python; HTML5; CSS3,21
+2,1,Clickhouse; Python; Django Framework + Django,4
+2,2,Clickhouse; Python; Django Framework + Postgresql,4
+2,3,Clickhouse; Python; Django Framework + Redis,4
+2,4,Django + Postgresql,4
+2,5,Django + Redis,4
+2,6,Postgresql + Redis,4
+2,7,CLI; ORM; Коммерческая разработка на Python; Английский язык + Django Rest Framework; PostgreSQL; FastAPI; SQL; NoSQL; Django; Kafka,3
+2,8,CLI; ORM; Коммерческая разработка на Python; Английский язык + RabbitMQ; Celery; Docker,3
+2,9,CLI; ORM; Коммерческая разработка на Python; Английский язык + git,3
+2,10,Django Rest Framework; PostgreSQL; FastAPI; SQL; NoSQL; Django; Kafka + RabbitMQ; Celery; Docker,3
+3,1,Clickhouse; Python; Django Framework + Django + Postgresql,4
+3,2,Clickhouse; Python; Django Framework + Django + Redis,4
+3,3,Clickhouse; Python; Django Framework + Postgresql + Redis,4
+3,4,Django + Postgresql + Redis,4
+3,5,CLI; ORM; Коммерческая разработка на Python; Английский язык + Django Rest Framework; PostgreSQL; FastAPI; SQL; NoSQL; Django; Kafka + RabbitMQ; Celery; Docker,3
+3,6,CLI; ORM; Коммерческая разработка на Python; Английский язык + Django Rest Framework; PostgreSQL; FastAPI; SQL; NoSQL; Django; Kafka + git,3
+3,7,CLI; ORM; Коммерческая разработка на Python; Английский язык + RabbitMQ; Celery; Docker + git,3
+3,8,Django Rest Framework; PostgreSQL; FastAPI; SQL; NoSQL; Django; Kafka + RabbitMQ; Celery; Docker + git,3
+3,9,Docstrings; Iron Python; Astropy; PyQt + NumPy + PEP-8,2
+3,10,Docstrings; Iron Python; Astropy; PyQt + NumPy + SciPy,2

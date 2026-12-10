@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "task": "binary classification: Python vacancy / other IT vacancy",
+  "model": "Spark ML Complement Naive Bayes",
+  "text_feature_source": "description (first 6000 characters)",
+  "text_limit_characters": 6000,
+  "label_rule": "vacancy name contains 'python' (case-insensitive), matching variant 2",
+  "train_months": "all available months except the latest two",
+  "test_months": [
+    "2024-09",
+    "2024-08"
+  ],
+  "train_rows": 151107,
+  "balanced_train_rows": 18642,
+  "test_rows": 78281,
+  "train_class_counts": {
+    "1": 3093,
+    "0": 148014
+  },
+  "test_confusion_matrix": {
+    "TP": 1535,
+    "FP": 13199,
+    "FN": 266,
+    "TN": 63281
+  },
+  "accuracy": 0.8279914666394144,
+  "precision": 0.10418080629835753,
+  "recall": 0.8523042754025542,
+  "f1": 0.18566676746295735,
+  "roc_auc": 0.9010084362999172,
+  "features": 8192,
+  "training_seconds": 25.94,
+  "model_path": "C:\\Users\\idleb\\Desktop\\инжДан\\lab6\\hw6_automation_spark_fix\\hw6_automation\\models\\python_segment_model",
+  "test_predictions_path": "C:\\Users\\idleb\\Desktop\\инжДан\\lab6\\hw6_automation_spark_fix\\hw6_automation\\results\\spark_ml_test_predictions",
+  "memory_optimizations": [
+    "disk-only persistence for prepared data and predictions",
+    "description text limited to 6000 characters",
+    "8192 HashingTF features maximum",
+    "negative class downsampled to max 5:1",
+    "Complement Naive Bayes classifier"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "assignment": "Домашнее задание №6 — Пакетная обработка больших данных",
+  "variant": "2 — Python-разработчик",
+  "segment_rule": "name contains Python (case-insensitive)",
+  "started_at": "2026-12-10T20:03:32.916907+00:00",
+  "source_csv": "C:\\Users\\idleb\\Desktop\\инжДан\\lab6\\hw6_automation_spark_fix\\hw6_automation\\input\\it_vacancies_2024.csv",
+  "bronze_rows": 229388,
+  "bronze_columns": 23,
+  "bronze_table": "bronze.vacancies_raw",
+  "silver_rows": 3731,
+  "silver_table": "silver.vacancies",
+  "quality_checks_count": 6,
+  "gold_rows_v1": 179695,
+  "gold_table": "gold.skill_stacks",
+  "gold_v1_snapshot_id": 8561305349665480386,
+  "gold_rows_v2": 179695,
+  "gold_new_medians_count": 667,
+  "gold_v2_snapshot_id": 6056618746372946178,
+  "gold_hw3_tag_snapshot_id": 8561305349665480386,
+  "spark_ml": {
+    "status": "success",
+    "task": "binary classification: Python vacancy / other IT vacancy",
+    "model": "Spark ML Complement Naive Bayes",
+    "text_feature_source": "description (first 6000 characters)",
+    "text_limit_characters": 6000,
+    "label_rule": "vacancy name contains 'python' (case-insensitive), matching variant 2",
+    "train_months": "all available months except the latest two",
+    "test_months": [
+      "2024-09",
+      "2024-08"
+    ],
+    "train_rows": 151107,
+    "balanced_train_rows": 18642,
+    "test_rows": 78281,
+    "train_class_counts": {
+      "1": 3093,
+      "0": 148014
+    },
+    "test_confusion_matrix": {
+      "TP": 1535,
+      "FP": 13199,
+      "FN": 266,
+      "TN": 63281
+    },
+    "accuracy": 0.8279914666394144,
+    "precision": 0.10418080629835753,
+    "recall": 0.8523042754025542,
+    "f1": 0.18566676746295735,
+    "roc_auc": 0.9010084362999172,
+    "features": 8192,
+    "training_seconds": 25.94,
+    "model_path": "C:\\Users\\idleb\\Desktop\\инжДан\\lab6\\hw6_automation_spark_fix\\hw6_automation\\models\\python_segment_model",
+    "test_predictions_path": "C:\\Users\\idleb\\Desktop\\инжДан\\lab6\\hw6_automation_spark_fix\\hw6_automation\\results\\spark_ml_test_predictions",
+    "memory_optimizations": [
+      "disk-only persistence for prepared data and predictions",
+      "description text limited to 6000 characters",
+      "8192 HashingTF features maximum",
+      "negative class downsampled to max 5:1",
+      "Complement Naive Bayes classifier"
+    ]
+  },
+  "status": "success",
+  "elapsed_seconds": 199.36,
+  "finished_at": "2026-12-10T20:06:52.272484+00:00",
+  "iceberg_tables": [
+    "bronze.vacancies_raw",
+    "silver.vacancies",
+    "gold.skill_stacks"
+  ],
+  "comparison_note": "Входные файлы ДЗ №3 содержат код, но не содержат сохранённого CSV с фактическим top-10. Поэтому HW3 reference воспроизведён по mapper-логике lab3.py на том же Bronze CSV без случайной симуляции падений маппера; это не подмена отсутствующего старого вывода. Контрольные зарплатные медианы из analytics.py отдельно сохранены в hw3_salary_baseline_comparison.csv.",
+  "archive": "C:\\Users\\idleb\\Desktop\\инжДан\\lab6\\hw6_automation_spark_fix\\hw6_automation\\results\\hw6_iceberg_catalog_and_tables.zip",
+  "spark_ml_resumed_separately": true,
+  "spark_ml_finished_at": "2026-12-10T20:14:21.255913+00:00"
+}

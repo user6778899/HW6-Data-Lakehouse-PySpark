@@ -1,0 +1,31 @@
+﻿stack_size,stack,vacancy_count,salary_count,median_salary
+1,Python,3561,608,150000.0
+1,PostgreSQL,1454,298,174000.0
+1,Git,1085,262,140000.0
+1,SQL,1050,245,155295.0
+1,Linux,940,151,150000.0
+1,Docker,938,178,190000.0
+1,Django Framework,771,161,140000.0
+1,Redis,510,119,174000.0
+1,FastAPI,492,78,150000.0
+1,Django,379,97,160000.0
+2,PostgreSQL + Python,1409,292,174000.0
+2,Git + Python,1044,257,140000.0
+2,Python + SQL,1024,242,155295.0
+2,Linux + Python,907,147,150000.0
+2,Docker + Python,890,177,190000.0
+2,Django Framework + Python,748,160,140000.0
+2,Git + PostgreSQL,528,139,165000.0
+2,Docker + PostgreSQL,515,115,200100.0
+2,Python + Redis,481,116,160950.0
+2,FastAPI + Python,468,77,155000.0
+3,Git + PostgreSQL + Python,507,135,165000.0
+3,Docker + PostgreSQL + Python,490,114,200000.0
+3,Django Framework + PostgreSQL + Python,444,92,140000.0
+3,PostgreSQL + Python + SQL,413,139,160950.0
+3,Git + Linux + Python,399,98,140000.0
+3,Docker + Git + Python,371,100,191400.0
+3,Git + Python + SQL,366,124,152250.0
+3,Docker + Python + SQL,308,91,212500.0
+3,PostgreSQL + Python + Redis,308,86,174000.0
+3,Django Framework + Git + Python,289,91,126150.0

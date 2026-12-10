@@ -1,0 +1,4 @@
+﻿metric,hw3_median_gross_or_unspecified,hw3_salary_count,hw6_median_net,hw6_salary_count,difference_rub,explanation
+Python overall,150000.0,812,150000.0,625,0.0,"В ДЗ №6: net, контроль качества и рублёвая валюта."
+Python + Kubernetes,150000.0,27,152250.0,22,2250.0,В ДЗ №6 медиана берётся по нормализованному навыку Kubernetes и net-зарплате.
+Python + HTML,100000.0,63,100000.0,63,0.0,В ДЗ №6 медиана берётся по нормализованному навыку HTML и net-зарплате.
